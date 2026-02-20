@@ -1,0 +1,189 @@
+/* ========================= */
+/* RESET */
+/* ========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: "Open Sans", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle at top, #1a1a1a, #0d0d0d 60%, #000);
+    color: white;
+}
+
+/* ========================= */
+/* CARD PRINCIPAL */
+/* ========================= */
+
+.big-box {
+    width: 95%;
+    max-width: 450px;
+    padding: 35px;
+    border-radius: 30px;
+    background: linear-gradient(145deg, #111111, #0a0a0a);
+    border: 1px solid #1f1f1f;
+    box-shadow: 
+        0 25px 60px rgba(0,0,0,0.9),
+        inset 0 0 30px rgba(255,255,255,0.02);
+    backdrop-filter: blur(15px);
+    animation: fadeIn 0.8s ease;
+}
+
+/* ========================= */
+/* INPUT */
+/* ========================= */
+
+.input-cidade {
+    width: calc(100% - 65px);
+    padding: 14px 18px;
+    border-radius: 40px;
+    border: 1px solid #222;
+    outline: none;
+    font-size: 14px;
+    background: linear-gradient(145deg, #0f0f0f, #141414);
+    color: white;
+    transition: 0.3s ease;
+}
+
+.input-cidade::placeholder {
+    color: rgba(255,255,255,0.4);
+}
+
+.input-cidade:focus {
+    border: 1px solid #444;
+    box-shadow: 0 0 15px rgba(255,255,255,0.05);
+}
+
+/* ========================= */
+/* BOTÃO */
+/* ========================= */
+
+.button-search {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 1px solid #222;
+    background: linear-gradient(145deg, #141414, #0c0c0c);
+    cursor: pointer;
+    margin-left: 10px;
+    transition: 0.3s ease;
+}
+
+.button-search:hover {
+    transform: scale(1.1);
+    background: linear-gradient(145deg, #1a1a1a, #101010);
+}
+
+.img-search {
+    width: 18px;
+    filter: invert(1);
+}
+
+/* ========================= */
+/* INFORMAÇÕES */
+/* ========================= */
+
+.medium-box {
+    margin-top: 40px;
+}
+
+/* Cidade */
+.cidade {
+    font-size: 28px;
+    font-weight: 300;
+    letter-spacing: 1px;
+}
+
+/* Temperatura */
+.temp {
+    font-size: 65px;
+    font-weight: 600;
+    margin-top: 20px;
+    background: linear-gradient(to bottom, #ffffff, #bfbfbf);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transition: 0.4s ease;
+}
+
+.temp:hover {
+    transform: scale(1.05);
+}
+
+/* Ícone + descrição */
+.minor-box {
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.img-prev {
+    width: 45px;
+}
+
+.text-prev {
+    margin-left: 15px;
+    font-size: 16px;
+    text-transform: capitalize;
+    color: rgba(255,255,255,0.7);
+}
+
+/* Umidade */
+.umidade {
+    margin-top: 20px;
+    font-size: 14px;
+    color: rgba(255,255,255,0.6);
+}
+
+/* ========================= */
+/* ANIMAÇÃO */
+/* ========================= */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ========================= */
+/* RESPONSIVO */
+/* ========================= */
+
+@media (max-width: 500px) {
+
+    .big-box {
+        padding: 25px;
+    }
+
+    .temp {
+        font-size: 50px;
+    }
+
+    .cidade {
+        font-size: 22px;
+    }
+}
+
+/* ========================= */
+/* MICRO DETALHES */
+/* ========================= */
+
+::selection {
+    background: #333;
+    color: white;
+}
+
+::-webkit-scrollbar {
+    width: 0px;
+}
